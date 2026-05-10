@@ -1,0 +1,24 @@
+# Core audio & wake word
+# NOTE: sounddevice replaces pyaudio — works natively on Python 3.14
+openwakeword>=0.6.0
+
+# Speech-to-text (offline)
+openai-whisper>=20231117
+
+# Text-to-speech (offline)
+pyttsx3>=2.90
+
+# Audio processing
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Whisper backend (CPU-only torch — install separately if GPU desired)
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# AI Brain
+google-generativeai>=0.8.0
+
+# Utilities
+sounddevice>=0.4.6
+pycaw>=20230407

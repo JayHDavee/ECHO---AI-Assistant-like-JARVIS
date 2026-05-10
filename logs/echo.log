@@ -1,0 +1,2331 @@
+2026-05-05 21:16:53  [92mINFO    [0m  [Parser]  Intent matched → action='open_url'  payload={'target': 'chatgpt'}
+2026-05-05 21:16:53  [92mINFO    [0m  [Parser]  Intent matched → action='search_google'  payload={'target': 'iron man suit'}
+2026-05-05 21:17:35  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'chrome'}
+2026-05-05 21:17:35  [92mINFO    [0m  [Parser]  Intent matched -> action='open_url'  payload={'target': 'chatgpt'}
+2026-05-05 21:17:35  [92mINFO    [0m  [Parser]  Intent matched -> action='search_google'  payload={'target': 'jarvis ai'}
+2026-05-05 21:17:35  [92mINFO    [0m  [Parser]  Intent matched -> action='tell_time'  payload={}
+2026-05-05 21:17:35  [92mINFO    [0m  [Parser]  Intent matched -> action='screenshot'  payload={}
+2026-05-05 21:17:35  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_up'  payload={}
+2026-05-05 21:17:35  [92mINFO    [0m  [Parser]  Intent matched -> action='shutdown_system'  payload={}
+2026-05-05 21:17:35  [92mINFO    [0m  [Parser]  No intent matched for: 'wake up daddy home'
+2026-05-05 21:27:28  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 21:27:28  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 21:27:28  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 21:27:34  [92mINFO    [0m  [WakeWord]  Initialising openWakeWord…
+2026-05-05 21:27:38  [92mINFO    [0m  [WakeWord]  OWW models loaded: ['C:\\Users\\Jay\\AppData\\Roaming\\Python\\Python314\\site-packages\\openwakeword\\resources/models/hey_jarvis_v0.1.onnx'] ✓
+2026-05-05 21:27:38  [92mINFO    [0m  [WakeWord]  Sounddevice mic stream started ✓
+2026-05-05 21:27:38  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 21:27:38  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 21:27:38  [92mINFO    [0m  [WakeWord]  🎙  Listening for wake word…  (say 'ECHO' or 'WAKE UP DADDY\'S HOME')
+2026-05-05 21:47:30  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-05 21:47:30  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-05 21:47:31  [92mINFO    [0m  [WakeWord]  Audio stream closed.
+2026-05-05 22:09:29  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 22:09:29  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 22:09:29  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 22:09:35  [92mINFO    [0m  [WakeWord]  Mic stream started (Energy VAD mode) ✓
+2026-05-05 22:09:35  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 22:09:35  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 22:09:35  [92mINFO    [0m  [WakeWord]  🎙  Listening for wake word…  (say 'ECHO' or 'WAKE UP DADDY\'S HOME')
+2026-05-05 22:09:37  [92mINFO    [0m  [Whisper]  Loading Whisper 'tiny' model (first-time download if needed)…
+2026-05-05 22:09:48  [92mINFO    [0m  [Whisper]  Whisper 'tiny' ready ✓
+2026-05-05 22:12:34  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'echo' in 'echo open google chrome.'
+2026-05-05 22:12:34  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:12:34  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:12:34  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:12:40  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:12:40  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-05 22:13:04  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-05 22:13:09  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:13:09  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:13:20  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'echo' in 'echo open google chrome.'
+2026-05-05 22:13:20  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:13:21  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:13:21  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:13:27  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:13:28  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:13:28  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:14:04  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'echo' in 'echo echo'
+2026-05-05 22:14:04  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:14:04  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:14:04  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:14:09  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:14:16  [92mINFO    [0m  [Whisper]  Command transcript: 'i wish... thank you.'
+2026-05-05 22:14:16  [92mINFO    [0m  [Parser]  No intent matched for: 'i wish... thank you.'
+2026-05-05 22:14:16  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:14:16  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'i wish... thank you.'. Please try again, Sir.
+2026-05-05 22:14:17  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:14:24  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'echo' in 'echo'
+2026-05-05 22:14:24  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:14:25  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:14:25  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:14:29  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:14:29  [92mINFO    [0m  [Whisper]  Command transcript: 'open google chrome.'
+2026-05-05 22:14:29  [92mINFO    [0m  [Parser]  Intent matched -> action='search_google'  payload={'target': 'chrome.'}
+2026-05-05 22:14:29  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:14:30  [92mINFO    [0m  [TTS]  [ECHO] Searching Google for 'chrome.', Sir.
+2026-05-05 22:14:30  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:16:02  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-05 22:16:02  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-05 22:16:03  [92mINFO    [0m  [WakeWord]  Audio stream closed.
+2026-05-05 22:21:27  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 22:21:27  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 22:21:27  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 22:21:33  [92mINFO    [0m  [WakeWord]  Mic stream started (Energy VAD mode) ✓
+2026-05-05 22:21:33  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 22:21:33  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 22:21:33  [92mINFO    [0m  [WakeWord]  Listening for wake word...  (say 'ECHO' or 'WAKE UP DADDY\'S HOME')
+2026-05-05 22:21:49  [92mINFO    [0m  [Whisper]  Loading Whisper 'tiny' model (first-time download if needed)…
+2026-05-05 22:21:50  [92mINFO    [0m  [Whisper]  Whisper 'tiny' ready ✓
+2026-05-05 22:22:46  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-05 22:22:46  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-05 22:22:47  [92mINFO    [0m  [WakeWord]  Audio stream closed.
+2026-05-05 22:25:17  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 22:25:18  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 22:25:18  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 22:25:25  [92mINFO    [0m  [WakeWord]  Mic stream started (Energy VAD mode) ✓
+2026-05-05 22:25:25  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 22:25:25  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 22:25:25  [92mINFO    [0m  [WakeWord]  Listening for wake word...  (say 'ECHO' or 'WAKE UP DADDY\'S HOME')
+2026-05-05 22:26:01  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 22:26:01  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 22:26:01  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 22:26:07  [92mINFO    [0m  [WakeWord]  Mic stream started (Energy VAD mode) ✓
+2026-05-05 22:26:07  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 22:26:07  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 22:26:07  [92mINFO    [0m  [WakeWord]  Listening for wake word...  (say 'ECHO' or 'WAKE UP DADDY\'S HOME')
+2026-05-05 22:26:10  [92mINFO    [0m  [Whisper]  Loading Whisper 'tiny' model (first-time download if needed)…
+2026-05-05 22:26:11  [92mINFO    [0m  [Whisper]  Whisper 'tiny' ready ✓
+2026-05-05 22:26:12  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:26:12  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:26:12  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:26:12  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:26:17  [92mINFO    [0m  [Whisper]  Loading Whisper 'tiny' model (first-time download if needed)…
+2026-05-05 22:26:18  [92mINFO    [0m  [Whisper]  Whisper 'tiny' ready ✓
+2026-05-05 22:26:18  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:26:18  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-05 22:26:19  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-05 22:26:24  [92mINFO    [0m  [Whisper]  Command transcript: '4'
+2026-05-05 22:26:24  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:26:34  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'i'm going to tell you what to do. hi.'
+2026-05-05 22:26:34  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:26:34  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'i'm going to tell you what to do. hi.'
+2026-05-05 22:26:34  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:26:34  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:26:34  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:26:34  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:26:34  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:26:38  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:26:38  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-05 22:26:38  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:26:39  [92mINFO    [0m  [Whisper]  Command transcript: 'open spotify'
+2026-05-05 22:26:39  [92mINFO    [0m  [Parser]  Intent matched -> action='open_url'  payload={'target': 'spotify'}
+2026-05-05 22:26:39  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:26:39  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-05 22:26:39  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify, Sir.
+2026-05-05 22:26:39  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:26:40  [92mINFO    [0m  [Whisper]  Command transcript: 'open spotify'
+2026-05-05 22:26:40  [92mINFO    [0m  [Parser]  Intent matched -> action='open_url'  payload={'target': 'spotify'}
+2026-05-05 22:26:40  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:26:41  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify, Sir.
+2026-05-05 22:26:41  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:26:41  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi, open spotify.'
+2026-05-05 22:26:41  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:26:42  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:26:42  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:26:43  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi, open ce сохранise q episodes.'
+2026-05-05 22:26:43  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:26:43  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:26:43  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:26:48  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:26:49  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:26:51  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:26:51  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:26:51  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:26:51  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:27:05  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'it's a model thing, it's good. hi.'
+2026-05-05 22:27:05  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:27:05  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:27:05  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:27:11  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:27:12  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:27:12  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:28:11  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:28:11  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:28:11  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:28:11  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:28:12  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:28:12  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:28:12  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:28:12  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:28:16  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:28:16  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:28:25  [92mINFO    [0m  [Whisper]  Command transcript: '单'
+2026-05-05 22:28:25  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:28:25  [92mINFO    [0m  [Whisper]  Command transcript: 'open camera...'
+2026-05-05 22:28:25  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'camera...'}
+2026-05-05 22:28:25  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:28:25  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch camera..., Sir.
+2026-05-05 22:28:25  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:28:33  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'politeness reform is through everyone hi'
+2026-05-05 22:28:33  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:28:33  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:28:33  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:28:33  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'virtual waterproofing that can help you to get everything ready for the water.'
+2026-05-05 22:28:33  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:28:33  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:28:33  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:28:37  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:28:37  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:28:38  [92mINFO    [0m  [Whisper]  Command transcript: 'open camera.'
+2026-05-05 22:28:38  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'camera.'}
+2026-05-05 22:28:38  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:28:38  [92mINFO    [0m  [Whisper]  Command transcript: 'open camera.'
+2026-05-05 22:28:38  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'camera.'}
+2026-05-05 22:28:38  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:28:38  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch camera., Sir.
+2026-05-05 22:28:38  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch camera., Sir.
+2026-05-05 22:28:38  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:28:38  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:28:46  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:28:46  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:28:46  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:28:46  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:28:47  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi, we'll come camera.'
+2026-05-05 22:28:47  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:28:48  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:28:48  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:28:51  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:28:51  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:28:52  [92mINFO    [0m  [Whisper]  Command transcript: 'open camera.'
+2026-05-05 22:28:52  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'camera.'}
+2026-05-05 22:28:52  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:28:52  [92mINFO    [0m  [Whisper]  Command transcript: 'open camera.'
+2026-05-05 22:28:52  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'camera.'}
+2026-05-05 22:28:52  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:28:52  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch camera., Sir.
+2026-05-05 22:28:52  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:28:53  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch camera., Sir.
+2026-05-05 22:28:53  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:30:53  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'i'm glad to hear you hi elsa'
+2026-05-05 22:30:53  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:30:53  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:30:53  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:30:57  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:31:00  [92mINFO    [0m  [Whisper]  Command transcript: 'i'
+2026-05-05 22:31:00  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:31:17  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'then taekyo don't hear it..... hi ta fiona bulb'
+2026-05-05 22:31:17  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:31:17  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:31:17  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:31:21  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:31:25  [92mINFO    [0m  [Whisper]  Command transcript: 'run thanks grandchildren'
+2026-05-05 22:31:25  [92mINFO    [0m  [Parser]  No intent matched for: 'run thanks grandchildren'
+2026-05-05 22:31:25  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:31:25  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'run thanks grandchildren'. Please try again, Sir.
+2026-05-05 22:31:26  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:31:47  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:31:47  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:31:47  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi!'
+2026-05-05 22:31:47  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:31:47  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:31:47  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:31:47  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:31:47  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:31:50  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:31:51  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:31:59  [92mINFO    [0m  [Whisper]  Command transcript: 'geezenshot'
+2026-05-05 22:31:59  [92mINFO    [0m  [Parser]  No intent matched for: 'geezenshot'
+2026-05-05 22:31:59  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:31:59  [92mINFO    [0m  [Whisper]  Command transcript: 'effective showing'
+2026-05-05 22:31:59  [92mINFO    [0m  [Parser]  No intent matched for: 'effective showing'
+2026-05-05 22:31:59  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:31:59  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'effective showing'. Please try again, Sir.
+2026-05-05 22:32:00  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:32:00  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'geezenshot'. Please try again, Sir.
+2026-05-05 22:32:00  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:32:08  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi'
+2026-05-05 22:32:08  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:32:08  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:32:08  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:32:08  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:32:08  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:32:08  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:32:08  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:32:14  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:32:14  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:32:17  [92mINFO    [0m  [Whisper]  Command transcript: 'i echo. text screenshot. text screenshot.'
+2026-05-05 22:32:17  [92mINFO    [0m  [Parser]  Intent matched -> action='screenshot'  payload={}
+2026-05-05 22:32:17  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:32:18  [92mINFO    [0m  [Whisper]  Command transcript: 'aieco tex grinch sword tex grinch sword'
+2026-05-05 22:32:18  [92mINFO    [0m  [Parser]  No intent matched for: 'aieco tex grinch sword tex grinch sword'
+2026-05-05 22:32:18  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:32:18  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'aieco tex grinch sword tex grinch sword'. Please try again, Sir.
+2026-05-05 22:32:18  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:32:19  [92mINFO    [0m  [TTS]  [ECHO] Screenshot saved to your Desktop, Sir.
+2026-05-05 22:32:19  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:32:32  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:32:32  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:32:32  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:32:32  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:32:36  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:32:40  [92mINFO    [0m  [Whisper]  Command transcript: 'text grinch shot'
+2026-05-05 22:32:40  [92mINFO    [0m  [Parser]  No intent matched for: 'text grinch shot'
+2026-05-05 22:32:40  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:32:40  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'text grinch shot'. Please try again, Sir.
+2026-05-05 22:32:41  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:33:03  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi'
+2026-05-05 22:33:03  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:03  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:33:03  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:03  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:03  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:03  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:03  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:07  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:33:07  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:33:08  [92mINFO    [0m  [Whisper]  Command transcript: 'take screen shot'
+2026-05-05 22:33:08  [92mINFO    [0m  [Parser]  No intent matched for: 'take screen shot'
+2026-05-05 22:33:08  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:33:08  [92mINFO    [0m  [Whisper]  Command transcript: 'take screen shot'
+2026-05-05 22:33:08  [92mINFO    [0m  [Parser]  No intent matched for: 'take screen shot'
+2026-05-05 22:33:08  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:33:08  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'take screen shot'. Please try again, Sir.
+2026-05-05 22:33:08  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'take screen shot'. Please try again, Sir.
+2026-05-05 22:33:08  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:33:08  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:33:18  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi'
+2026-05-05 22:33:18  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:19  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:19  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:21  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:33:22  [92mINFO    [0m  [Whisper]  Command transcript: 'hi.'
+2026-05-05 22:33:22  [92mINFO    [0m  [Parser]  No intent matched for: 'hi.'
+2026-05-05 22:33:22  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:33:23  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'hi.'. Please try again, Sir.
+2026-05-05 22:33:23  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi well'
+2026-05-05 22:33:23  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:23  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:23  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:23  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:33:23  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi. hi.'
+2026-05-05 22:33:23  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:24  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:24  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:26  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:33:26  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:33:28  [92mINFO    [0m  [Whisper]  Command transcript: 'open not-pad.'
+2026-05-05 22:33:28  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'not-pad.'}
+2026-05-05 22:33:28  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:33:28  [92mINFO    [0m  [Whisper]  Command transcript: 'open not-pad.'
+2026-05-05 22:33:28  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'not-pad.'}
+2026-05-05 22:33:28  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:33:28  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch not-pad., Sir.
+2026-05-05 22:33:28  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:33:28  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch not-pad., Sir.
+2026-05-05 22:33:28  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:33:32  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'this is the one.'
+2026-05-05 22:33:32  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:33  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:33  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:39  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:33:40  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:33:40  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:40  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:40  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:43  [92mINFO    [0m  [Whisper]  Command transcript: '... ...'
+2026-05-05 22:33:43  [92mINFO    [0m  [Parser]  No intent matched for: '... ...'
+2026-05-05 22:33:43  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:33:44  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:33:44  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand '... ...'. Please try again, Sir.
+2026-05-05 22:33:44  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:33:45  [92mINFO    [0m  [Whisper]  Command transcript: 'what time is it?'
+2026-05-05 22:33:45  [92mINFO    [0m  [Parser]  Intent matched -> action='tell_time'  payload={}
+2026-05-05 22:33:45  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:33:46  [92mINFO    [0m  [TTS]  [ECHO] The current time is 10:33 PM, Sir.
+2026-05-05 22:33:46  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:33:55  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi'
+2026-05-05 22:33:55  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:55  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi'
+2026-05-05 22:33:55  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:33:55  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:55  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:56  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:33:56  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:33:58  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:33:58  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:34:00  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the date?'
+2026-05-05 22:34:00  [92mINFO    [0m  [Parser]  Intent matched -> action='tell_date'  payload={}
+2026-05-05 22:34:00  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:34:00  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the date?'
+2026-05-05 22:34:00  [92mINFO    [0m  [Parser]  Intent matched -> action='tell_date'  payload={}
+2026-05-05 22:34:00  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:34:00  [92mINFO    [0m  [TTS]  [ECHO] Today is Tuesday, May 05, 2026, Sir.
+2026-05-05 22:34:00  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:34:00  [92mINFO    [0m  [TTS]  [ECHO] Today is Tuesday, May 05, 2026, Sir.
+2026-05-05 22:34:00  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:34:07  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:34:07  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:34:08  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:34:08  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:34:08  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'no. hi.'
+2026-05-05 22:34:08  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:34:08  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:34:08  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:34:11  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:34:11  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:34:12  [92mINFO    [0m  [Whisper]  Command transcript: 'volume up'
+2026-05-05 22:34:12  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_up'  payload={}
+2026-05-05 22:34:12  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:34:13  [92mINFO    [0m  [Whisper]  Command transcript: 'volume up'
+2026-05-05 22:34:13  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_up'  payload={}
+2026-05-05 22:34:13  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:34:14  [92mINFO    [0m  [TTS]  [ECHO] Volume increased, Sir.
+2026-05-05 22:34:14  [92mINFO    [0m  [TTS]  [ECHO] Volume increased, Sir.
+2026-05-05 22:34:14  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:34:14  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:34:20  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'high.'
+2026-05-05 22:34:20  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:34:20  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:34:20  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:34:24  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:34:25  [92mINFO    [0m  [Whisper]  Command transcript: 'volume down to 70'
+2026-05-05 22:34:25  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_down'  payload={}
+2026-05-05 22:34:25  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:34:26  [92mINFO    [0m  [TTS]  [ECHO] Volume decreased, Sir.
+2026-05-05 22:34:26  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:34:26  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'highest volume down to 17.'
+2026-05-05 22:34:26  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:34:27  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:34:27  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:34:33  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:34:37  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi!'
+2026-05-05 22:34:37  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:34:37  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:34:37  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:34:38  [92mINFO    [0m  [Whisper]  Command transcript: 'helen helod'
+2026-05-05 22:34:38  [92mINFO    [0m  [Parser]  No intent matched for: 'helen helod'
+2026-05-05 22:34:38  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:34:38  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'helen helod'. Please try again, Sir.
+2026-05-05 22:34:38  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:34:39  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:34:39  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi.'
+2026-05-05 22:34:39  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:34:39  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:34:39  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:34:40  [92mINFO    [0m  [Whisper]  Command transcript: 'cool. thank you.'
+2026-05-05 22:34:40  [92mINFO    [0m  [Parser]  No intent matched for: 'cool. thank you.'
+2026-05-05 22:34:40  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:34:41  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'cool. thank you.'. Please try again, Sir.
+2026-05-05 22:34:41  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:34:45  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:34:46  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:34:46  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:35:00  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'thanks for watching!'
+2026-05-05 22:35:00  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:35:01  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:35:01  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:35:04  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:35:12  [92mINFO    [0m  [Whisper]  Command transcript: 'hi eco'
+2026-05-05 22:35:12  [92mINFO    [0m  [Parser]  No intent matched for: 'hi eco'
+2026-05-05 22:35:12  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:35:12  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'hi eco'. Please try again, Sir.
+2026-05-05 22:35:13  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:35:14  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'i'm giving this to you. hey. let's do another word, we're all available there. hit the repeat button, pen, and spread the hoppe encouraging 모양. cut the meringue through großen sheets, but the side-ús are removing down the marks, taking shape of your fist'
+2026-05-05 22:35:14  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:35:14  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:35:14  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:35:15  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi, waves!'
+2026-05-05 22:35:15  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:35:15  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:35:15  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:35:19  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:35:19  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:35:24  [92mINFO    [0m  [Whisper]  Command transcript: 'hi, eco. hi, eco. hi, eco.'
+2026-05-05 22:35:24  [92mINFO    [0m  [Parser]  No intent matched for: 'hi, eco. hi, eco. hi, eco.'
+2026-05-05 22:35:24  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:35:24  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'hi, eco. hi, eco. hi, eco.'. Please try again, Sir.
+2026-05-05 22:35:25  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:35:26  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi igor'
+2026-05-05 22:35:26  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:35:27  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:35:27  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:35:27  [92mINFO    [0m  [Whisper]  Command transcript: 'signals have length and global'
+2026-05-05 22:35:27  [92mINFO    [0m  [Parser]  No intent matched for: 'signals have length and global'
+2026-05-05 22:35:27  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:35:27  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'signals have length and global'. Please try again, Sir.
+2026-05-05 22:35:28  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:35:30  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi, fine'
+2026-05-05 22:35:30  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:35:30  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:35:30  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:35:33  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:35:34  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:35:34  [92mINFO    [0m  [TTS]  [ECHO] I didn't hear anything, Sir.
+2026-05-05 22:35:36  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:35:39  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'where do you go? this one seems to be...'
+2026-05-05 22:35:39  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:35:39  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:35:39  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:35:42  [92mINFO    [0m  [Whisper]  Command transcript: '因为'
+2026-05-05 22:35:42  [92mINFO    [0m  [Parser]  No intent matched for: '因为'
+2026-05-05 22:35:42  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:35:42  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand '因为'. Please try again, Sir.
+2026-05-05 22:35:42  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:35:44  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi such a good baby....'
+2026-05-05 22:35:44  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:35:44  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:35:44  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:35:44  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:35:49  [92mINFO    [0m  [Whisper]  Command transcript: 'do le do no volume down volume down'
+2026-05-05 22:35:49  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_down'  payload={}
+2026-05-05 22:35:49  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:35:50  [92mINFO    [0m  [TTS]  [ECHO] Volume decreased, Sir.
+2026-05-05 22:35:50  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:35:50  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:35:58  [92mINFO    [0m  [Whisper]  Command transcript: 'and turn your number yellow.'
+2026-05-05 22:35:58  [92mINFO    [0m  [Parser]  No intent matched for: 'and turn your number yellow.'
+2026-05-05 22:35:58  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:35:58  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'and turn your number yellow.'. Please try again, Sir.
+2026-05-05 22:35:58  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:36:02  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'if i use juttap likes this a lot of leather !'
+2026-05-05 22:36:02  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:36:02  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:36:02  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:36:04  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:36:06  [92mINFO    [0m  [Whisper]  Command transcript: 'next time.'
+2026-05-05 22:36:06  [92mINFO    [0m  [Parser]  No intent matched for: 'next time.'
+2026-05-05 22:36:06  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:36:06  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'next time.'. Please try again, Sir.
+2026-05-05 22:36:06  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:36:32  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'i think it would look right now.'
+2026-05-05 22:36:32  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:36:33  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:36:33  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:36:37  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:36:42  [92mINFO    [0m  [Whisper]  Command transcript: 'if you you you you speak'
+2026-05-05 22:36:42  [92mINFO    [0m  [Parser]  No intent matched for: 'if you you you you speak'
+2026-05-05 22:36:42  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:36:42  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'if you you you you speak'. Please try again, Sir.
+2026-05-05 22:36:42  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:36:58  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'hi illu'
+2026-05-05 22:36:58  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:36:58  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:36:58  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:37:04  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:37:05  [92mINFO    [0m  [Whisper]  Command transcript: 'give me the reward names of india.'
+2026-05-05 22:37:05  [92mINFO    [0m  [Parser]  No intent matched for: 'give me the reward names of india.'
+2026-05-05 22:37:05  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:37:05  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'give me the reward names of india.'. Please try again, Sir.
+2026-05-05 22:37:05  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:37:44  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'you sh headphones, you shipper!'
+2026-05-05 22:37:44  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:37:44  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:37:44  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:37:46  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:37:47  [92mINFO    [0m  [Whisper]  Command transcript: 'hi.'
+2026-05-05 22:37:47  [92mINFO    [0m  [Parser]  No intent matched for: 'hi.'
+2026-05-05 22:37:47  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:37:47  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'hi.'. Please try again, Sir.
+2026-05-05 22:37:47  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:38:17  [92mINFO    [0m  [WakeWord]  Wake phrase confirmed: 'hi' in 'he quiere 24 7 sounding very well, but he still puts a bail brew on lakes for 23. he gives 어�ori-dolls 60 degrees ja grass eh? faithfully watching a play called xia and y 겨 the ring so the mouse would a- ...'
+2026-05-05 22:38:17  [92mINFO    [0m  [TTS]  [ECHO] Yes? I'm listening, Sir.
+2026-05-05 22:38:17  [92mINFO    [0m  [ECHO]  Recording user command…
+2026-05-05 22:38:17  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:38:19  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:38:27  [92mINFO    [0m  [Whisper]  Command transcript: 'you don't know.'
+2026-05-05 22:38:27  [92mINFO    [0m  [Parser]  No intent matched for: 'you don't know.'
+2026-05-05 22:38:27  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:38:28  [92mINFO    [0m  [TTS]  [ECHO] I didn't understand 'you don't know.'. Please try again, Sir.
+2026-05-05 22:38:28  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:41:08  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 22:41:09  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 22:41:09  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 22:41:14  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 22:41:14  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 22:41:14  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:41:14  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:41:21  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 22:41:22  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 22:41:22  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 22:41:28  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 22:41:28  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 22:41:28  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:41:28  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:41:31  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:41:31  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-05 22:41:31  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:41:31  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-05 22:41:33  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-05 22:41:33  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-05 22:41:34  [92mINFO    [0m  [Whisper]  Command transcript: 'open google chrome.'
+2026-05-05 22:41:34  [92mINFO    [0m  [Whisper]  Command transcript: 'open google chrome.'
+2026-05-05 22:41:34  [92mINFO    [0m  [Parser]  Intent matched -> action='search_google'  payload={'target': 'chrome.'}
+2026-05-05 22:41:34  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:41:34  [92mINFO    [0m  [Parser]  Intent matched -> action='search_google'  payload={'target': 'chrome.'}
+2026-05-05 22:41:34  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:41:35  [92mINFO    [0m  [TTS]  [ECHO] Searching Google for 'chrome.', Sir.
+2026-05-05 22:41:35  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:41:35  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:41:35  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:41:35  [92mINFO    [0m  [TTS]  [ECHO] Searching Google for 'chrome.', Sir.
+2026-05-05 22:41:35  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:41:35  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:41:35  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:41:41  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:41:42  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:41:42  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:41:42  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:41:42  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:41:44  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:41:44  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:41:44  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:41:48  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:41:49  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:41:50  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:41:50  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:41:50  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:41:50  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:41:50  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:41:50  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:42:02  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:42:02  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:42:04  [92mINFO    [0m  [Whisper]  Command transcript: '3rd time minister of india on google'
+2026-05-05 22:42:04  [92mINFO    [0m  [Parser]  No intent matched for: '3rd time minister of india on google'
+2026-05-05 22:42:04  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:42:04  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:42:04  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:42:04  [92mINFO    [0m  [Whisper]  Command transcript: '3rd time minister of india on google'
+2026-05-05 22:42:04  [92mINFO    [0m  [Parser]  No intent matched for: '3rd time minister of india on google'
+2026-05-05 22:42:04  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:42:04  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:42:04  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:42:16  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:42:18  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:42:19  [92mINFO    [0m  [Whisper]  Command transcript: 'prime minister of india on ruvanth.'
+2026-05-05 22:42:19  [92mINFO    [0m  [Parser]  No intent matched for: 'prime minister of india on ruvanth.'
+2026-05-05 22:42:19  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:42:19  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:42:19  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:42:22  [92mINFO    [0m  [Whisper]  Command transcript: 'prime minister of india on 22.'
+2026-05-05 22:42:22  [92mINFO    [0m  [Parser]  No intent matched for: 'prime minister of india on 22.'
+2026-05-05 22:42:22  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:42:22  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:42:22  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:42:30  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:42:30  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:42:31  [92mINFO    [0m  [Whisper]  Command transcript: 'open youtube.'
+2026-05-05 22:42:31  [92mINFO    [0m  [Parser]  Intent matched -> action='open_url'  payload={'target': 'youtube'}
+2026-05-05 22:42:31  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:42:31  [92mINFO    [0m  [Whisper]  Command transcript: 'open youtube.'
+2026-05-05 22:42:31  [92mINFO    [0m  [Parser]  Intent matched -> action='open_url'  payload={'target': 'youtube'}
+2026-05-05 22:42:31  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:42:31  [92mINFO    [0m  [TTS]  [ECHO] Opening youtube, Sir.
+2026-05-05 22:42:31  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:42:31  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:42:31  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:42:31  [92mINFO    [0m  [TTS]  [ECHO] Opening youtube, Sir.
+2026-05-05 22:42:31  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:42:31  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:42:31  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:43:22  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:43:22  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:43:23  [92mINFO    [0m  [Whisper]  Command transcript: 'and ahmedabad to delhi flight price.'
+2026-05-05 22:43:23  [92mINFO    [0m  [Parser]  No intent matched for: 'and ahmedabad to delhi flight price.'
+2026-05-05 22:43:23  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:43:23  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:43:23  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:43:24  [92mINFO    [0m  [Whisper]  Command transcript: 'and ahmedabad to delhi flight price.'
+2026-05-05 22:43:24  [92mINFO    [0m  [Parser]  No intent matched for: 'and ahmedabad to delhi flight price.'
+2026-05-05 22:43:24  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:43:24  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:43:24  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:43:46  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:43:46  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:43:55  [92mINFO    [0m  [Whisper]  Command transcript: 'close the works head.'
+2026-05-05 22:43:55  [92mINFO    [0m  [Parser]  No intent matched for: 'close the works head.'
+2026-05-05 22:43:55  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:43:55  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:43:55  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:43:55  [92mINFO    [0m  [Whisper]  Command transcript: 'close your workscap.'
+2026-05-05 22:43:55  [92mINFO    [0m  [Parser]  No intent matched for: 'close your workscap.'
+2026-05-05 22:43:55  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:43:55  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:43:55  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:44:00  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:44:00  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:44:09  [92mINFO    [0m  [Whisper]  Command transcript: 'loadats eb'
+2026-05-05 22:44:09  [92mINFO    [0m  [Parser]  No intent matched for: 'loadats eb'
+2026-05-05 22:44:09  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:44:09  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:44:09  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:44:09  [92mINFO    [0m  [Whisper]  Command transcript: 'on closed whatsapp.'
+2026-05-05 22:44:09  [92mINFO    [0m  [Parser]  No intent matched for: 'on closed whatsapp.'
+2026-05-05 22:44:09  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:44:09  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:44:09  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:44:18  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:44:18  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:44:19  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:44:19  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:44:19  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:44:19  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:44:19  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:44:19  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:44:27  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:44:27  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:44:28  [92mINFO    [0m  [Whisper]  Command transcript: 'close pre-browser.'
+2026-05-05 22:44:28  [92mINFO    [0m  [Parser]  No intent matched for: 'close pre-browser.'
+2026-05-05 22:44:28  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:44:28  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:44:28  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:44:28  [92mINFO    [0m  [Whisper]  Command transcript: 'close pre-browser.'
+2026-05-05 22:44:28  [92mINFO    [0m  [Parser]  No intent matched for: 'close pre-browser.'
+2026-05-05 22:44:28  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:44:28  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:44:28  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:44:47  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:44:47  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:44:48  [92mINFO    [0m  [Whisper]  Command transcript: 'open calculator.'
+2026-05-05 22:44:48  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'calculator.'}
+2026-05-05 22:44:48  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:44:48  [92mINFO    [0m  [Whisper]  Command transcript: 'open calculator.'
+2026-05-05 22:44:48  [92mINFO    [0m  [Parser]  Intent matched -> action='open_app'  payload={'target': 'calculator.'}
+2026-05-05 22:44:48  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:44:48  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch calculator., Sir.
+2026-05-05 22:44:48  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:44:48  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:44:48  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:44:48  [92mINFO    [0m  [TTS]  [ECHO] Attempting to launch calculator., Sir.
+2026-05-05 22:44:48  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:44:48  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:44:48  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:45:16  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:45:16  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:45:18  [92mINFO    [0m  [Whisper]  Command transcript: 'what time is it?'
+2026-05-05 22:45:18  [92mINFO    [0m  [Parser]  Intent matched -> action='tell_time'  payload={}
+2026-05-05 22:45:18  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:45:18  [92mINFO    [0m  [Whisper]  Command transcript: 'what time is it?'
+2026-05-05 22:45:18  [92mINFO    [0m  [Parser]  Intent matched -> action='tell_time'  payload={}
+2026-05-05 22:45:18  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:45:18  [92mINFO    [0m  [TTS]  [ECHO] The current time is 10:45 PM, Sir.
+2026-05-05 22:45:18  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:45:18  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:45:18  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:45:18  [92mINFO    [0m  [TTS]  [ECHO] The current time is 10:45 PM, Sir.
+2026-05-05 22:45:18  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:45:18  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:45:18  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:45:33  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:45:33  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:45:34  [92mINFO    [0m  [Whisper]  Command transcript: 'volume up.'
+2026-05-05 22:45:34  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_up'  payload={}
+2026-05-05 22:45:34  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:45:34  [92mINFO    [0m  [Whisper]  Command transcript: 'volume up.'
+2026-05-05 22:45:34  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_up'  payload={}
+2026-05-05 22:45:34  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:45:35  [92mINFO    [0m  [TTS]  [ECHO] Volume increased, Sir.
+2026-05-05 22:45:36  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:45:36  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:45:36  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:45:36  [92mINFO    [0m  [TTS]  [ECHO] Volume increased, Sir.
+2026-05-05 22:45:36  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:45:36  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:45:36  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:45:42  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:45:42  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:45:44  [92mINFO    [0m  [Whisper]  Command transcript: 'volume down to 0.'
+2026-05-05 22:45:44  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_down'  payload={}
+2026-05-05 22:45:44  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:45:44  [92mINFO    [0m  [Whisper]  Command transcript: 'volume down to 0.'
+2026-05-05 22:45:44  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_down'  payload={}
+2026-05-05 22:45:44  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:45:44  [92mINFO    [0m  [TTS]  [ECHO] Volume decreased, Sir.
+2026-05-05 22:45:45  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:45:45  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:45:45  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:45:45  [92mINFO    [0m  [TTS]  [ECHO] Volume decreased, Sir.
+2026-05-05 22:45:45  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:45:45  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:45:45  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:45:50  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:45:50  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:45:51  [92mINFO    [0m  [Whisper]  Command transcript: 'volume down to 50.'
+2026-05-05 22:45:51  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_down'  payload={}
+2026-05-05 22:45:51  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:45:51  [92mINFO    [0m  [Whisper]  Command transcript: 'volume down to 50.'
+2026-05-05 22:45:51  [92mINFO    [0m  [Parser]  Intent matched -> action='volume_down'  payload={}
+2026-05-05 22:45:51  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:45:52  [92mINFO    [0m  [TTS]  [ECHO] Volume decreased, Sir.
+2026-05-05 22:45:52  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:45:53  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:45:53  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:45:53  [92mINFO    [0m  [TTS]  [ECHO] Volume decreased, Sir.
+2026-05-05 22:45:53  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:45:53  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:45:53  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:07  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:07  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:08  [92mINFO    [0m  [Whisper]  Command transcript: 'volume now'
+2026-05-05 22:46:08  [92mINFO    [0m  [Parser]  No intent matched for: 'volume now'
+2026-05-05 22:46:08  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:46:08  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:08  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:08  [92mINFO    [0m  [Whisper]  Command transcript: 'volume now'
+2026-05-05 22:46:08  [92mINFO    [0m  [Parser]  No intent matched for: 'volume now'
+2026-05-05 22:46:08  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:46:08  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:08  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:13  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:13  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:14  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:46:14  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:14  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:15  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 22:46:15  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:15  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:21  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:21  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:28  [92mINFO    [0m  [Whisper]  Command transcript: 'the могут.'
+2026-05-05 22:46:28  [92mINFO    [0m  [Parser]  No intent matched for: 'the могут.'
+2026-05-05 22:46:28  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:46:28  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:28  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:29  [92mINFO    [0m  [Whisper]  Command transcript: 'mute.'
+2026-05-05 22:46:29  [92mINFO    [0m  [Parser]  Intent matched -> action='toggle_mute'  payload={}
+2026-05-05 22:46:29  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:46:30  [92mINFO    [0m  [TTS]  [ECHO] Audio toggled, Sir.
+2026-05-05 22:46:30  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:46:30  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:30  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:35  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:35  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:36  [92mINFO    [0m  [Whisper]  Command transcript: 'music'
+2026-05-05 22:46:36  [92mINFO    [0m  [Parser]  No intent matched for: 'music'
+2026-05-05 22:46:36  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:46:36  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:36  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:36  [92mINFO    [0m  [Whisper]  Command transcript: 'music'
+2026-05-05 22:46:36  [92mINFO    [0m  [Parser]  No intent matched for: 'music'
+2026-05-05 22:46:36  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:46:36  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:36  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:43  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:43  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:51  [92mINFO    [0m  [Whisper]  Command transcript: 'т'
+2026-05-05 22:46:51  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:51  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:51  [92mINFO    [0m  [Whisper]  Command transcript: 'with a mute'
+2026-05-05 22:46:51  [92mINFO    [0m  [Parser]  Intent matched -> action='toggle_mute'  payload={}
+2026-05-05 22:46:51  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:46:51  [92mINFO    [0m  [TTS]  [ECHO] Audio toggled, Sir.
+2026-05-05 22:46:52  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:46:52  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:52  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:55  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:56  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:46:57  [92mINFO    [0m  [Whisper]  Command transcript: 'lock screen.'
+2026-05-05 22:46:57  [92mINFO    [0m  [Parser]  Intent matched -> action='lock_screen'  payload={}
+2026-05-05 22:46:57  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:46:57  [92mINFO    [0m  [Whisper]  Command transcript: 'lock screen.'
+2026-05-05 22:46:57  [92mINFO    [0m  [Parser]  Intent matched -> action='lock_screen'  payload={}
+2026-05-05 22:46:57  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 22:46:57  [92mINFO    [0m  [TTS]  [ECHO] Screen locked, Sir.
+2026-05-05 22:46:57  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:46:57  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:57  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:46:58  [92mINFO    [0m  [TTS]  [ECHO] Screen locked, Sir.
+2026-05-05 22:46:58  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 22:46:58  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:46:58  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:47:01  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:47:01  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:47:15  [92mINFO    [0m  [Whisper]  Command transcript: 'oh'
+2026-05-05 22:47:15  [92mINFO    [0m  [Parser]  No intent matched for: 'oh'
+2026-05-05 22:47:15  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:47:15  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:47:15  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:47:15  [92mINFO    [0m  [Whisper]  Command transcript: 'oh iclub.'
+2026-05-05 22:47:15  [92mINFO    [0m  [Parser]  No intent matched for: 'oh iclub.'
+2026-05-05 22:47:15  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:47:15  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:47:15  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:47:31  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:47:31  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 22:47:33  [92mINFO    [0m  [Whisper]  Command transcript: 'close this main.py file.'
+2026-05-05 22:47:33  [92mINFO    [0m  [Parser]  No intent matched for: 'close this main.py file.'
+2026-05-05 22:47:33  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:47:33  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:47:33  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:47:33  [92mINFO    [0m  [Whisper]  Command transcript: 'close this main.py file.'
+2026-05-05 22:47:33  [92mINFO    [0m  [Parser]  No intent matched for: 'close this main.py file.'
+2026-05-05 22:47:33  [92mINFO    [0m  [ECHO]  Ignoring unknown speech...
+2026-05-05 22:47:33  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 22:47:33  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 22:47:36  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-05 22:47:36  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-05 23:15:59  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 23:16:00  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 23:16:00  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 23:16:06  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 23:16:06  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 23:16:06  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:16:06  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:16:15  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:16:15  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-05 23:16:17  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-05 23:16:19  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the camera of japan?'
+2026-05-05 23:16:19  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the camera of japan?'
+2026-05-05 23:16:21  [92mINFO    [0m  [Gemini]  Gemini chose tool: search_web with args: {'query': 'capital of Japan'}
+2026-05-05 23:16:21  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:16:22  [92mINFO    [0m  [TTS]  [ECHO] Searching Google for 'capital of Japan', Sir.
+2026-05-05 23:16:22  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:16:22  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:16:22  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:16:53  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:16:54  [92mINFO    [0m  [Whisper]  Command transcript: 'set the volume to 20%'
+2026-05-05 23:16:54  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'set the volume to 20%'
+2026-05-05 23:16:56  [92mINFO    [0m  [Gemini]  Gemini chose tool: set_system_volume with args: {'level': 20.0}
+2026-05-05 23:16:56  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:16:57  [91mERROR   [0m  [Executor]  Failed to set volume via pycaw: 'AudioDevice' object has no attribute 'Activate'
+2026-05-05 23:16:57  [92mINFO    [0m  [TTS]  [ECHO] I was unable to adjust the volume, Sir.
+2026-05-05 23:16:57  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:16:57  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:16:57  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:17:09  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:17:10  [92mINFO    [0m  [Whisper]  Command transcript: 'or per google chrome.'
+2026-05-05 23:17:10  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'or per google chrome.'
+2026-05-05 23:17:12  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'chrome'}
+2026-05-05 23:17:12  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:17:12  [92mINFO    [0m  [TTS]  [ECHO] Opening chrome, Sir.
+2026-05-05 23:17:12  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:17:12  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:17:12  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:17:25  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:17:26  [92mINFO    [0m  [Whisper]  Command transcript: 'open google, sorry, open your deal on braverozm.'
+2026-05-05 23:17:26  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open google, sorry, open your deal on braverozm.'
+2026-05-05 23:17:36  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_website with args: {'url': 'brave.com'}
+2026-05-05 23:17:36  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:17:36  [92mINFO    [0m  [TTS]  [ECHO] Sorry Sir, I don't have a URL for 'brave.com'.
+2026-05-05 23:17:36  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:17:36  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:17:36  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:17:43  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:17:44  [92mINFO    [0m  [Whisper]  Command transcript: 'open youtube'
+2026-05-05 23:17:44  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open youtube'
+2026-05-05 23:17:46  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_website with args: {'url': 'youtube'}
+2026-05-05 23:17:46  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:17:46  [92mINFO    [0m  [TTS]  [ECHO] Opening youtube, Sir.
+2026-05-05 23:17:46  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:17:46  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:17:46  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:17:59  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:18:00  [92mINFO    [0m  [Whisper]  Command transcript: 'spider-manly test trailer.'
+2026-05-05 23:18:00  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'spider-manly test trailer.'
+2026-05-05 23:18:02  [92mINFO    [0m  [Gemini]  Gemini chose tool: search_web with args: {'query': 'Spider-Man latest trailer'}
+2026-05-05 23:18:02  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:18:02  [92mINFO    [0m  [TTS]  [ECHO] Searching Google for 'Spider-Man latest trailer', Sir.
+2026-05-05 23:18:02  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:18:02  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:18:02  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:18:14  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:18:19  [92mINFO    [0m  [Whisper]  Command transcript: 'play spider when lit is thriller on youtube'
+2026-05-05 23:18:19  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'play spider when lit is thriller on youtube'
+2026-05-05 23:18:21  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_website with args: {'url': 'youtube.com/results?search_query=spider+when+lit+is+thriller'}
+2026-05-05 23:18:21  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:18:22  [92mINFO    [0m  [TTS]  [ECHO] Sorry Sir, I don't have a URL for 'youtube.com/results?search_query=spider+when+lit+is+thriller'.
+2026-05-05 23:18:22  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:18:22  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:18:22  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:18:30  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:18:31  [92mINFO    [0m  [Whisper]  Command transcript: 'play spider-man's latest trailer on youtube.'
+2026-05-05 23:18:31  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'play spider-man's latest trailer on youtube.'
+2026-05-05 23:18:33  [92mINFO    [0m  [Gemini]  Gemini chose tool: search_web with args: {'query': 'spider-man latest trailer youtube'}
+2026-05-05 23:18:33  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:18:34  [92mINFO    [0m  [TTS]  [ECHO] Searching Google for 'spider-man latest trailer youtube', Sir.
+2026-05-05 23:18:34  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:18:34  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:18:34  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:18:45  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:18:46  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the time?'
+2026-05-05 23:18:46  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the time?'
+2026-05-05 23:18:47  [92mINFO    [0m  [Gemini]  Gemini chose tool: get_current_time with args: {}
+2026-05-05 23:18:47  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:18:48  [92mINFO    [0m  [TTS]  [ECHO] The current time is 11:18 PM, Sir.
+2026-05-05 23:18:48  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:18:48  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:18:48  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:19:27  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:19:28  [92mINFO    [0m  [Whisper]  Command transcript: 'open 45'
+2026-05-05 23:19:28  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open 45'
+2026-05-05 23:19:30  [92mINFO    [0m  [Gemini]  Gemini chose tool: set_system_volume with args: {'level': 45.0}
+2026-05-05 23:19:30  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:19:30  [91mERROR   [0m  [Executor]  Failed to set volume via pycaw: 'AudioDevice' object has no attribute 'Activate'
+2026-05-05 23:19:30  [92mINFO    [0m  [TTS]  [ECHO] I was unable to adjust the volume, Sir.
+2026-05-05 23:19:31  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:19:31  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:19:31  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:19:35  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:19:36  [92mINFO    [0m  [Whisper]  Command transcript: 'open spotify.'
+2026-05-05 23:19:36  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open spotify.'
+2026-05-05 23:19:37  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'spotify'}
+2026-05-05 23:19:37  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:19:37  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify in your browser, Sir.
+2026-05-05 23:19:38  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:19:38  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:19:38  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:20:03  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the capital of japan'
+2026-05-05 23:20:05  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-05 23:20:34  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:20:35  [92mINFO    [0m  [Whisper]  Command transcript: 'opens 45 app install in this system.'
+2026-05-05 23:20:35  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'opens 45 app install in this system.'
+2026-05-05 23:20:38  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-05 23:20:38  [92mINFO    [0m  [TTS]  [ECHO] I am sorry, I cannot find an application called "45 app install". Please tell me the name of the app you would like to open.
+2026-05-05 23:20:39  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:20:39  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:20:39  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:20:39  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 23:20:39  [92mINFO    [0m  [TTS]  [ECHO] Test one
+2026-05-05 23:20:41  [92mINFO    [0m  [TTS]  [ECHO] Test two
+2026-05-05 23:20:45  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:20:46  [92mINFO    [0m  [Whisper]  Command transcript: 'open spotify app instagram'
+2026-05-05 23:20:46  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open spotify app instagram'
+2026-05-05 23:20:47  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'spotify'}
+2026-05-05 23:20:47  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:20:47  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify in your browser, Sir.
+2026-05-05 23:20:47  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:20:47  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:20:47  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:20:56  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:20:57  [92mINFO    [0m  [Whisper]  Command transcript: 'open spotify app installed in the system.'
+2026-05-05 23:20:57  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open spotify app installed in the system.'
+2026-05-05 23:20:59  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'spotify'}
+2026-05-05 23:20:59  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:20:59  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify in your browser, Sir.
+2026-05-05 23:20:59  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:20:59  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:20:59  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:21:14  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:21:15  [92mINFO    [0m  [Whisper]  Command transcript: 'open spotify installed in this system.'
+2026-05-05 23:21:15  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open spotify installed in this system.'
+2026-05-05 23:21:17  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'spotify'}
+2026-05-05 23:21:17  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:21:17  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify in your browser, Sir.
+2026-05-05 23:21:17  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:21:17  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:21:17  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:21:28  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:21:30  [92mINFO    [0m  [Whisper]  Command transcript: 'why are you opening spotify on pre-ear when i have installed it in this system?'
+2026-05-05 23:21:30  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'why are you opening spotify on pre-ear when i have installed it in this system?'
+2026-05-05 23:21:32  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-05 23:21:32  [92mINFO    [0m  [TTS]  [ECHO] I am not opening Spotify. I only take actions based on your explicit commands. If you'd like me to open Spotify, just let me know.
+2026-05-05 23:21:33  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:21:33  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:21:33  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:21:43  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:21:44  [92mINFO    [0m  [Whisper]  Command transcript: 'yeah, opens 45.'
+2026-05-05 23:21:44  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'yeah, opens 45.'
+2026-05-05 23:21:46  [92mINFO    [0m  [Gemini]  Gemini chose tool: set_system_volume with args: {'level': 45.0}
+2026-05-05 23:21:46  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:21:46  [91mERROR   [0m  [Executor]  Failed to set volume via pycaw: 'AudioDevice' object has no attribute 'Activate'
+2026-05-05 23:21:46  [92mINFO    [0m  [TTS]  [ECHO] I was unable to adjust the volume, Sir.
+2026-05-05 23:21:47  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:21:47  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:21:47  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:21:50  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:21:51  [92mINFO    [0m  [Whisper]  Command transcript: 'open spotify'
+2026-05-05 23:21:51  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open spotify'
+2026-05-05 23:21:52  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'spotify'}
+2026-05-05 23:21:52  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:21:53  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify in your browser, Sir.
+2026-05-05 23:21:53  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:21:53  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:21:53  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:22:02  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:22:06  [92mINFO    [0m  [Whisper]  Command transcript: '那 to volume 220%'
+2026-05-05 23:22:06  [92mINFO    [0m  [Gemini]  Sending to Gemini: '那 to volume 220%'
+2026-05-05 23:22:09  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-05 23:22:09  [92mINFO    [0m  [TTS]  [ECHO] I'm sorry, I can't set the volume to 220%. The volume level must be between 0 and 100.
+2026-05-05 23:22:09  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:22:09  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:22:09  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:22:15  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:22:16  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 23:22:16  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:22:16  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:22:24  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:22:25  [92mINFO    [0m  [Whisper]  Command transcript: 'that volume to 20%.'
+2026-05-05 23:22:25  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'that volume to 20%.'
+2026-05-05 23:22:27  [92mINFO    [0m  [Gemini]  Gemini chose tool: set_system_volume with args: {'level': 20.0}
+2026-05-05 23:22:27  [92mINFO    [0m  [TTS]  [ECHO] Executing your command, Sir.
+2026-05-05 23:22:28  [91mERROR   [0m  [Executor]  Failed to set volume via pycaw: 'AudioDevice' object has no attribute 'Activate'
+2026-05-05 23:22:28  [92mINFO    [0m  [TTS]  [ECHO] I was unable to adjust the volume, Sir.
+2026-05-05 23:22:28  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:22:28  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:22:28  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:22:36  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:22:37  [92mINFO    [0m  [Whisper]  Command transcript: 'volume down.'
+2026-05-05 23:22:37  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'volume down.'
+2026-05-05 23:22:38  [91mERROR   [0m  [Gemini]  Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 22.234208766s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 22
+}
+]
+2026-05-05 23:22:38  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:22:38  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:22:38  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:22:38  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:22:48  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:22:49  [92mINFO    [0m  [Whisper]  Command transcript: 'volume down to 20.'
+2026-05-05 23:22:49  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'volume down to 20.'
+2026-05-05 23:22:49  [91mERROR   [0m  [Gemini]  Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 10.96725784s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 10
+}
+]
+2026-05-05 23:22:49  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:22:49  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:22:49  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:22:49  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:23:16  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:23:20  [92mINFO    [0m  [Whisper]  Command transcript: 'take note.'
+2026-05-05 23:23:20  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'take note.'
+2026-05-05 23:23:21  [91mERROR   [0m  [Gemini]  Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 39.406179215s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 39
+}
+]
+2026-05-05 23:23:21  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:23:21  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:23:21  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:23:21  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:23:28  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-05 23:23:28  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-05 23:23:46  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 23:23:46  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 23:23:46  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 23:23:52  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 23:23:52  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 23:23:52  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:23:52  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:23:55  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:23:55  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-05 23:23:57  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-05 23:23:58  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the time?'
+2026-05-05 23:23:58  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the time?'
+2026-05-05 23:23:59  [91mERROR   [0m  [Gemini]  Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 894.223843ms. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+}
+]
+2026-05-05 23:23:59  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:24:00  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:24:00  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:24:00  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:24:05  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:24:06  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the time?'
+2026-05-05 23:24:06  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the time?'
+2026-05-05 23:24:07  [91mERROR   [0m  [Gemini]  Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 53.292724052s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 53
+}
+]
+2026-05-05 23:24:07  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:24:07  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:24:07  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:24:07  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:24:45  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:24:46  [92mINFO    [0m  [Whisper]  Command transcript: 'should have the subscription of claude.'
+2026-05-05 23:24:46  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'should have the subscription of claude.'
+2026-05-05 23:24:47  [91mERROR   [0m  [Gemini]  Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 13.482626965s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 13
+}
+]
+2026-05-05 23:24:47  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:24:47  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:24:47  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:24:47  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:27:21  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:27:22  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 23:27:22  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:27:22  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:28:00  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:28:01  [92mINFO    [0m  [Whisper]  Command transcript: ''
+2026-05-05 23:28:01  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:28:01  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:28:41  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-05 23:28:41  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-05 23:29:02  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-05 23:29:02  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-05 23:29:02  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-05 23:29:08  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-05 23:29:08  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-05 23:29:08  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:29:08  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:29:12  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:29:12  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-05 23:29:13  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-05 23:29:14  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the time?'
+2026-05-05 23:29:14  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the time?'
+2026-05-05 23:29:15  [91mERROR   [0m  [Gemini]  Gemini generation error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-05-05 23:29:15  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:29:15  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:29:15  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:29:15  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:29:21  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:29:25  [92mINFO    [0m  [Whisper]  Command transcript: 'there you go!!'
+2026-05-05 23:29:25  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'there you go!!'
+2026-05-05 23:29:25  [91mERROR   [0m  [Gemini]  Gemini generation error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-05-05 23:29:25  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:29:25  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:29:25  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:29:25  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:29:30  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-05 23:29:30  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the date?'
+2026-05-05 23:29:30  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the date?'
+2026-05-05 23:29:31  [91mERROR   [0m  [Gemini]  Gemini generation error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-05-05 23:29:31  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-05 23:29:31  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-05 23:29:31  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-05 23:29:31  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-05 23:29:36  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-05 23:29:36  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-06 00:06:54  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-06 00:06:55  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-06 00:06:55  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-06 00:07:00  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-06 00:07:00  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-06 00:07:00  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 00:07:00  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 00:07:06  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 00:07:06  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-06 00:07:07  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-06 00:07:08  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the time?'
+2026-05-06 00:07:08  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the time?'
+2026-05-06 00:07:10  [91mERROR   [0m  [Gemini]  Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 50.253396654s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 50
+}
+]
+2026-05-06 00:07:10  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-06 00:07:10  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 00:07:10  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 00:07:10  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 00:07:17  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-06 00:07:17  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-06 11:41:56  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-06 11:41:57  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-06 11:41:57  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-06 11:42:03  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-06 11:42:03  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-06 11:42:03  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:42:03  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:42:12  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:42:12  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-06 11:42:13  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-06 11:42:15  [92mINFO    [0m  [Whisper]  Command transcript: 'what type is it?'
+2026-05-06 11:42:15  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what type is it?'
+2026-05-06 11:42:15  [91mERROR   [0m  [Gemini]  Gemini generation error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 43.533408899s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 43
+}
+]
+2026-05-06 11:42:15  [92mINFO    [0m  [TTS]  [ECHO] I encountered a problem processing your request, Sir.
+2026-05-06 11:42:15  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:42:15  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:42:15  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:48:42  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.5-flash' initialized with chat session ✓
+2026-05-06 11:48:42  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what time is it'
+2026-05-06 11:48:42  [93mWARNING [0m  [Gemini]  Rate limited on 'gemini-2.5-flash'. Switching to fallback 'gemini-2.0-flash'...
+2026-05-06 11:48:42  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.0-flash' initialized with chat session ✓
+2026-05-06 11:48:42  [93mWARNING [0m  [Gemini]  Rate limited on 'gemini-2.0-flash'. Switching to fallback 'gemini-2.0-flash-lite'...
+2026-05-06 11:48:42  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.0-flash-lite' initialized with chat session ✓
+2026-05-06 11:48:43  [93mWARNING [0m  [Gemini]  Rate limited on 'gemini-2.0-flash-lite'. Switching to fallback 'gemini-2.5-flash-lite'...
+2026-05-06 11:48:43  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.5-flash-lite' initialized with chat session ✓
+2026-05-06 11:48:44  [92mINFO    [0m  [Gemini]  Gemini chose tool: get_current_time with args: {}
+2026-05-06 11:48:57  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.5-flash' initialized with chat session ✓
+2026-05-06 11:48:57  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'how are you doing today ECHO'
+2026-05-06 11:48:58  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:49:09  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-06 11:49:09  [92mINFO    [0m  [TTS]  [ECHO] First test
+2026-05-06 11:49:10  [92mINFO    [0m  [TTS]  [ECHO] Second test
+2026-05-06 11:49:12  [92mINFO    [0m  [TTS]  [ECHO] Third test, and I am still speaking, Sir.
+2026-05-06 11:51:15  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-06 11:51:15  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
+2026-05-06 11:51:44  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.5-flash' initialized with chat session ✓
+2026-05-06 11:51:45  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-06 11:51:45  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-06 11:51:45  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-06 11:51:51  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-06 11:51:51  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-06 11:51:51  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:51:51  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:51:51  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:51:51  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:51:58  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:51:58  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:51:58  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:51:58  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:52:05  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:52:05  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:52:05  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:52:05  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:52:12  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:52:12  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:52:12  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:52:12  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:52:19  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:52:19  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:52:19  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:52:19  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:52:26  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:52:26  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:52:26  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:52:26  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:52:33  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:52:33  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:52:33  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:52:33  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:52:40  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:52:40  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:52:40  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:52:40  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:52:47  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:52:47  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:52:47  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:52:47  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:52:54  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:52:54  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:52:54  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:52:54  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:53:01  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:53:01  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:53:01  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:53:01  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:53:08  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:53:08  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:53:08  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:53:08  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:53:15  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:53:15  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:53:15  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:53:15  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:53:21  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:53:21  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:53:21  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:53:21  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:53:28  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:53:28  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:53:28  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:53:28  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:53:35  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:53:35  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:53:35  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:53:35  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:53:42  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:53:42  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:53:42  [91mERROR   [0m  [ECHO]  Error in command loop: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+Traceback (most recent call last):
+  File "C:\Jay\Projects\ECHO\main.py", line 79, in run
+    audio_path = record_command()
+  File "C:\Jay\Projects\ECHO\utils\recorder.py", line 48, in record_command
+    with sd.InputStream(
+         ~~~~~~~~~~~~~~^
+        samplerate=sr,
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        callback=_cb,
+        ^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 1457, in __init__
+    _StreamBase.__init__(self, kind='input', wrap_callback='array',
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         **_remove_self(locals()))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 914, in __init__
+    _check(_lib.Pa_OpenStream(self._ptr, iparameters, oparameters,
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              samplerate, blocksize, stream_flags,
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              callback_ptr, userdata),
+                              ^^^^^^^^^^^^^^^^^^^^^^^^
+           f'Error opening {self.__class__.__name__}')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Jay\AppData\Roaming\Python\Python314\site-packages\sounddevice.py", line 2838, in _check
+    raise PortAudioError(errormsg, err)
+sounddevice.PortAudioError: Error opening InputStream: Invalid number of channels [PaErrorCode -9998]
+2026-05-06 11:53:42  [92mINFO    [0m  [TTS]  [ECHO] I encountered an error, Sir, but I'm still operational. Standing by.
+2026-05-06 11:54:50  [92mINFO    [0m  [Recorder]  Using configured device 1: 'Microphone Array (2- Intel® Sma' (4 ch)
+2026-05-06 11:55:12  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.5-flash' initialized with chat session ✓
+2026-05-06 11:55:13  [92mINFO    [0m  [Recorder]  Using configured device 1: 'Microphone Array (2- Intel® Sma' (4 ch)
+2026-05-06 11:55:13  [92mINFO    [0m  [ECHO]  Booting ECHO…
+2026-05-06 11:55:13  [92mINFO    [0m  [TTS]  TTS voice: Microsoft David Desktop - English (United States)
+2026-05-06 11:55:13  [92mINFO    [0m  [TTS]  [ECHO] ECHO online. All systems initialised. I'm ready, Sir.
+2026-05-06 11:55:19  [92mINFO    [0m  [ECHO]  Pre-loading Whisper models…
+2026-05-06 11:55:19  [92mINFO    [0m  [ECHO]  Whisper models ready ✓
+2026-05-06 11:55:19  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:55:19  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:55:23  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:55:23  [92mINFO    [0m  [Whisper]  Loading Whisper 'base' model (first-time download if needed)…
+2026-05-06 11:55:24  [92mINFO    [0m  [Whisper]  Whisper 'base' ready ✓
+2026-05-06 11:55:25  [92mINFO    [0m  [Whisper]  Command transcript: 'what time is it?'
+2026-05-06 11:55:25  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what time is it?'
+2026-05-06 11:55:26  [93mWARNING [0m  [Gemini]  Rate limited on 'gemini-2.5-flash'. Switching to fallback 'gemini-2.0-flash'...
+2026-05-06 11:55:26  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.0-flash' initialized with chat session ✓
+2026-05-06 11:55:26  [93mWARNING [0m  [Gemini]  Rate limited on 'gemini-2.0-flash'. Switching to fallback 'gemini-2.0-flash-lite'...
+2026-05-06 11:55:27  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.0-flash-lite' initialized with chat session ✓
+2026-05-06 11:55:27  [93mWARNING [0m  [Gemini]  Rate limited on 'gemini-2.0-flash-lite'. Switching to fallback 'gemini-2.5-flash-lite'...
+2026-05-06 11:55:27  [92mINFO    [0m  [Gemini]  Gemini model 'gemini-2.5-flash-lite' initialized with chat session ✓
+2026-05-06 11:55:28  [92mINFO    [0m  [Gemini]  Gemini chose tool: get_current_time with args: {}
+2026-05-06 11:55:28  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:55:30  [92mINFO    [0m  [TTS]  [ECHO] The current time is 11:55 AM, Sir.
+2026-05-06 11:55:34  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:55:34  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:55:34  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:55:40  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:55:41  [92mINFO    [0m  [Whisper]  Command transcript: 'what is the date?'
+2026-05-06 11:55:41  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'what is the date?'
+2026-05-06 11:55:42  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:55:42  [92mINFO    [0m  [TTS]  [ECHO] I can tell you the time, but I do not have the functionality to check the current date. Sir.
+2026-05-06 11:55:48  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:55:48  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:55:48  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:55:56  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:55:57  [92mINFO    [0m  [Whisper]  Command transcript: 'can you put youtube on browser?'
+2026-05-06 11:55:57  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'can you put youtube on browser?'
+2026-05-06 11:55:58  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_website with args: {'url': 'youtube'}
+2026-05-06 11:55:58  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:56:01  [92mINFO    [0m  [TTS]  [ECHO] Opening youtube, Sir.
+2026-05-06 11:56:03  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:56:03  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:56:03  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:56:13  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:56:14  [92mINFO    [0m  [Whisper]  Command transcript: 'and also can you show me the latest era of pokemon movie?'
+2026-05-06 11:56:14  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'and also can you show me the latest era of pokemon movie?'
+2026-05-06 11:56:16  [92mINFO    [0m  [Gemini]  Gemini chose tool: search_web with args: {'query': 'latest era of pokemon movie'}
+2026-05-06 11:56:16  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:56:19  [92mINFO    [0m  [TTS]  [ECHO] Searching Google for 'latest era of pokemon movie', Sir.
+2026-05-06 11:56:23  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:56:23  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:56:23  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:56:31  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:56:32  [92mINFO    [0m  [Whisper]  Command transcript: 'okay, search for latest trailer for spider-man movie and start playing it on youtube.'
+2026-05-06 11:56:32  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'okay, search for latest trailer for spider-man movie and start playing it on youtube.'
+2026-05-06 11:56:33  [92mINFO    [0m  [Gemini]  Gemini chose tool: search_web with args: {'query': 'latest trailer for spider-man movie'}
+2026-05-06 11:56:33  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:56:35  [92mINFO    [0m  [TTS]  [ECHO] Searching Google for 'latest trailer for spider-man movie', Sir.
+2026-05-06 11:56:40  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:56:40  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:56:40  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:56:45  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:56:46  [92mINFO    [0m  [Whisper]  Command transcript: 'we are just starting the trailer.'
+2026-05-06 11:56:46  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'we are just starting the trailer.'
+2026-05-06 11:56:48  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:56:48  [92mINFO    [0m  [TTS]  [ECHO] Understood, Sir. I will keep the volume at a moderate level unless you instruct me otherwise.
+2026-05-06 11:56:54  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:56:54  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:56:54  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:57:00  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:57:05  [92mINFO    [0m  [Whisper]  Command transcript: 'the atif the volume to 80 percent.'
+2026-05-06 11:57:05  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'the atif the volume to 80 percent.'
+2026-05-06 11:57:06  [92mINFO    [0m  [Gemini]  Gemini chose tool: set_system_volume with args: {'level': 80.0}
+2026-05-06 11:57:06  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:57:08  [91mERROR   [0m  [Executor]  Failed to set volume via pycaw: 'AudioDevice' object has no attribute 'Activate'
+2026-05-06 11:57:09  [92mINFO    [0m  [TTS]  [ECHO] I was unable to adjust the volume, Sir.
+2026-05-06 11:57:12  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:57:12  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:57:12  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:57:16  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:57:17  [92mINFO    [0m  [Whisper]  Command transcript: 'volume up.'
+2026-05-06 11:57:17  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'volume up.'
+2026-05-06 11:57:18  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:57:18  [92mINFO    [0m  [TTS]  [ECHO] I'm sorry, Sir. I can only set the volume to a specific percentage. Please tell me the exact volume level you would like.
+2026-05-06 11:57:27  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:57:27  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:57:27  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:57:31  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:57:35  [92mINFO    [0m  [Whisper]  Command transcript: '20.'
+2026-05-06 11:57:35  [92mINFO    [0m  [Gemini]  Sending to Gemini: '20.'
+2026-05-06 11:57:36  [92mINFO    [0m  [Gemini]  Gemini chose tool: set_system_volume with args: {'level': 20.0}
+2026-05-06 11:57:36  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:57:39  [91mERROR   [0m  [Executor]  Failed to set volume via pycaw: 'AudioDevice' object has no attribute 'Activate'
+2026-05-06 11:57:39  [92mINFO    [0m  [TTS]  [ECHO] I was unable to adjust the volume, Sir.
+2026-05-06 11:57:42  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:57:42  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:57:42  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:57:47  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:57:48  [92mINFO    [0m  [Whisper]  Command transcript: 'can you open spotify?'
+2026-05-06 11:57:48  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'can you open spotify?'
+2026-05-06 11:57:49  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'spotify'}
+2026-05-06 11:57:49  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:57:52  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify in your browser, Sir.
+2026-05-06 11:57:55  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:57:55  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:57:55  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:58:05  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:58:06  [92mINFO    [0m  [Whisper]  Command transcript: 'can you open this? what if i have installed it?'
+2026-05-06 11:58:06  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'can you open this? what if i have installed it?'
+2026-05-06 11:58:07  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:58:07  [92mINFO    [0m  [TTS]  [ECHO] Please clarify what you would like me to open, Sir. If you are referring to an application, please provide its name.
+2026-05-06 11:58:15  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:58:15  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:58:15  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:58:19  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:58:20  [92mINFO    [0m  [Whisper]  Command transcript: 'name is 44.'
+2026-05-06 11:58:20  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'name is 44.'
+2026-05-06 11:58:21  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:58:21  [92mINFO    [0m  [TTS]  [ECHO] I am sorry, Sir. I cannot open an application named "44." Please provide the correct name of the application you wish to open.
+2026-05-06 11:58:30  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:58:30  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:58:30  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:58:33  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:58:34  [92mINFO    [0m  [Whisper]  Command transcript: 'spotify.'
+2026-05-06 11:58:34  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'spotify.'
+2026-05-06 11:58:35  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'spotify'}
+2026-05-06 11:58:35  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:58:38  [92mINFO    [0m  [TTS]  [ECHO] Opening spotify in your browser, Sir.
+2026-05-06 11:58:41  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:58:41  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:58:41  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:58:48  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:58:49  [92mINFO    [0m  [Whisper]  Command transcript: 'okay, then can you open netflix?'
+2026-05-06 11:58:49  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'okay, then can you open netflix?'
+2026-05-06 11:58:51  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_website with args: {'url': 'netflix'}
+2026-05-06 11:58:51  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 11:58:53  [92mINFO    [0m  [TTS]  [ECHO] Opening netflix, Sir.
+2026-05-06 11:58:56  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:58:56  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:58:56  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:59:06  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:59:11  [92mINFO    [0m  [Whisper]  Command transcript: 'in other words, no panel cleared. board of trustees.'
+2026-05-06 11:59:11  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'in other words, no panel cleared. board of trustees.'
+2026-05-06 11:59:12  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:59:12  [92mINFO    [0m  [TTS]  [ECHO] I am not sure what you mean by that, Sir. Can you please rephrase your request?
+2026-05-06 11:59:18  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:59:18  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:59:18  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:59:22  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:59:26  [92mINFO    [0m  [Whisper]  Command transcript: 'noburn rational'
+2026-05-06 11:59:26  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'noburn rational'
+2026-05-06 11:59:28  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:59:28  [92mINFO    [0m  [TTS]  [ECHO] I am sorry, Sir. I do not understand that request. Can you please provide more details or rephrase it?
+2026-05-06 11:59:36  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:59:36  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:59:36  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:59:40  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:59:44  [92mINFO    [0m  [Whisper]  Command transcript: 'open not pad operator'
+2026-05-06 11:59:44  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'open not pad operator'
+2026-05-06 11:59:46  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 11:59:46  [92mINFO    [0m  [TTS]  [ECHO] It seems like you are trying to open Notepad. Would you like me to open that for you, Sir?
+2026-05-06 11:59:52  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 11:59:52  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 11:59:52  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 11:59:56  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 11:59:57  [92mINFO    [0m  [Whisper]  Command transcript: 'yes, please.'
+2026-05-06 11:59:57  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'yes, please.'
+2026-05-06 11:59:58  [92mINFO    [0m  [Gemini]  Gemini chose tool: open_application with args: {'app_name': 'notepad'}
+2026-05-06 11:59:58  [92mINFO    [0m  [TTS]  [ECHO] Right away, Sir.
+2026-05-06 12:00:00  [92mINFO    [0m  [TTS]  [ECHO] Launching notepad, Sir.
+2026-05-06 12:00:03  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 12:00:03  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 12:00:03  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 12:00:08  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 12:00:13  [92mINFO    [0m  [Whisper]  Command transcript: 'i closed the not note pen.'
+2026-05-06 12:00:13  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'i closed the not note pen.'
+2026-05-06 12:00:16  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 12:00:16  [92mINFO    [0m  [TTS]  [ECHO] As you wish, Sir.
+2026-05-06 12:00:18  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 12:00:18  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 12:00:18  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 12:00:30  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 12:00:35  [92mINFO    [0m  [Whisper]  Command transcript: 'rules the knots betting.'
+2026-05-06 12:00:35  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'rules the knots betting.'
+2026-05-06 12:00:36  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 12:00:36  [92mINFO    [0m  [TTS]  [ECHO] I'm sorry, Sir. I do not understand that request. Could you please rephrase it?
+2026-05-06 12:00:43  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 12:00:43  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 12:00:43  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 12:00:47  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 12:00:48  [92mINFO    [0m  [Whisper]  Command transcript: 'closed the knot pen.'
+2026-05-06 12:00:48  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'closed the knot pen.'
+2026-05-06 12:00:48  [93mWARNING [0m  [Gemini]  Rate limited (attempt 1/3). Retrying in 5s...
+2026-05-06 12:00:53  [93mWARNING [0m  [Gemini]  Rate limited (attempt 2/3). Retrying in 10s...
+2026-05-06 12:01:04  [92mINFO    [0m  [Gemini]  Gemini generated text response.
+2026-05-06 12:01:04  [92mINFO    [0m  [TTS]  [ECHO] I assume you are referring to Notepad, Sir. Is there anything else I can assist you with?
+2026-05-06 12:01:10  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 12:01:10  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 12:01:10  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 12:01:14  [92mINFO    [0m  [Recorder]  Command audio saved → C:\Jay\Projects\ECHO\temp_command.wav
+2026-05-06 12:01:15  [92mINFO    [0m  [Whisper]  Command transcript: 'close it.'
+2026-05-06 12:01:15  [92mINFO    [0m  [Gemini]  Sending to Gemini: 'close it.'
+2026-05-06 12:01:15  [93mWARNING [0m  [Gemini]  Rate limited (attempt 1/3). Retrying in 5s...
+2026-05-06 12:01:20  [93mWARNING [0m  [Gemini]  Rate limited (attempt 2/3). Retrying in 10s...
+2026-05-06 12:01:31  [93mWARNING [0m  [Gemini]  Rate limited (attempt 3/3). Retrying in 20s...
+2026-05-06 12:01:51  [91mERROR   [0m  [Gemini]  Gemini rate limit exceeded after 3 retries. All models exhausted.
+2026-05-06 12:01:51  [92mINFO    [0m  [TTS]  [ECHO] My connection to the Gemini servers is temporarily unavailable, Sir. The API quota may be exhausted. Please try again in a moment.
+2026-05-06 12:02:00  [92mINFO    [0m  [ECHO]  Command cycle complete. Returning to idle.
+────────────────────────────────────────────────────────────
+2026-05-06 12:02:00  [92mINFO    [0m  [ECHO]  🎙 Listening for a command…
+2026-05-06 12:02:00  [92mINFO    [0m  [Recorder]  Recording command…
+2026-05-06 12:02:01  [92mINFO    [0m  [ECHO]  Shutdown requested by user.
+2026-05-06 12:02:01  [92mINFO    [0m  [TTS]  [ECHO] Shutting down. It was an honour, Sir. Goodbye.
